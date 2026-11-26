@@ -1,4 +1,4 @@
-#Privacy-preserved-sleep-apnea-detection
+# Privacy-preserved-sleep-apnea-detection
 
 A federated learning-powered framework for detecting sleep apnea using smartwatch data, designed to preserve user privacy by training models locally and aggregating insights without sharing raw sensitive data.
 

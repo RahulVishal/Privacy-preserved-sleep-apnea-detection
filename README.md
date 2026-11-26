@@ -1,5 +1,3 @@
-# Privacy‑Preserved Sleep Apnea Detection 🛡️😴
-
 A federated learning-powered framework for detecting sleep apnea using smartwatch data, designed to preserve user privacy by training models locally and aggregating insights without sharing raw sensitive data.
 
 ## 🚀 Project Overview
